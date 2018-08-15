@@ -7,6 +7,6 @@
 * Add a leading "0" in front of single digit coordinates: 
 ```
 =IF(LEN(A2)=1,CONCATENATE("0",A2),TEXT(A2,"0"))
-=IF(LEN(E2)=1,CONCATENATE("0",E2),TEXT(E2,"0"))
+=IF(LEN(D2)=1,CONCATENATE("0",D2),TEXT(D2,"0"))
 ```
 * concatenate the two character X with the the two character Y

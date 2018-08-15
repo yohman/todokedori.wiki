@@ -13,3 +13,12 @@
 ```
 =CONCATENATE(F2,C2)
 ```
+* copy and paste special/values to eliminate forumulas
+* delete unnecessary columns. Should end up with: ID, Y, X, City, 1cm, 1cmyear, 100cm, 100cmyear, Date
+* save as 2011-04.csv
+* go to https://www.csvjson.com/csv2json
+* convert to json, copy into Sublime
+* add the variable name `todokedori.data["2011-04"]=`
+* find all instances of `ID": [0-9]` (makes sure regex is on)
+* add quotes around the ID values
+* save as 2011-04.json

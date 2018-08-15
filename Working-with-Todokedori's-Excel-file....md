@@ -10,3 +10,6 @@
 =IF(LEN(D2)=1,CONCATENATE("0",D2),TEXT(D2,"0"))
 ```
 * concatenate the two character X with the the two character Y
+```
+=CONCATENATE(F2,C2)
+```

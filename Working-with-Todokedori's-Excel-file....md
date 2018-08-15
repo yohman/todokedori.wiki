@@ -3,6 +3,7 @@
 * Change the rows labeled A-Z to numeric values from lookup table
 ```
 =LOOKUP(B2,'Lookup TAble'!$A$2:$A$35,'Lookup TAble'!$B$2:$B$35)
+{=INDEX('Lookup TAble'!$B$2:$B$35,MATCH(TRUE,EXACT(B2,'Lookup TAble'!$A$2:$A$35),0))}
 ```
 * Add a leading "0" in front of single digit coordinates: 
 ```

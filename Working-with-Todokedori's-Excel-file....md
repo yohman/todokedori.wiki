@@ -5,11 +5,6 @@
 =INDEX('Lookup TAble'!$B$2:$B$35,MATCH(TRUE,EXACT(B2,'Lookup TAble'!$A$2:$A$35),0))
 ```
 
-For Namie data:
-```
-=INDEX(Lookup2!$P$5:$P$407,MATCH(TRUE,EXACT(D2,Lookup2!$M$5:$M$407),0))
-```
-
 * Add a leading "0" in front of single digit coordinates: 
 ```
 =IF(LEN(A2)=1,CONCATENATE("0",A2),TEXT(A2,"0"))
@@ -28,3 +23,16 @@ For Namie data:
 * find all instances of `ID": [0-9]` (makes sure regex is on)
 * add quotes around the ID values
 * save as 2011-04.json
+
+## For Namie data:
+
+```
+=CONCATENATE(A2,B2)
+
+=INDEX(Lookup2!$P$5:$P$407,MATCH(TRUE,EXACT(C2,Lookup2!$M$5:$M$407),0))
+
+=LEFT(D2,2)
+
+=right(d2,2)
+```
+

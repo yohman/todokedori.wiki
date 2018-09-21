@@ -24,7 +24,7 @@
 * add quotes around the ID values
 * save as 2011-04.json
 
-## For Namie data:
+## For Namie data 9-14:
 
 ```
 =CONCATENATE(A2,B2)
@@ -35,4 +35,19 @@
 
 =right(d2,2)
 ```
+
+## For Namie data 2-8
+```
+=IF(LEN(A2)=1,CONCATENATE("0",A2),TEXT(A2,"0"))
+=IF(LEN(C2)=1,CONCATENATE("0",C2),TEXT(C2,"0"))
+
+=CONCATENATE(C2,E2)
+
+=INDEX(Lookup2!$Q$5:$Q$407,MATCH(TRUE,EXACT(A2,Lookup2!$M$5:$M$407),0))
+
+=LEFT(B2,2)
+=RIGHT(B2,2)
+
+```
+
 

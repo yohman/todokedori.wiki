@@ -24,7 +24,19 @@
 * add quotes around the ID values
 * save as 2011-04.json
 
+
 ## For Namie data 9-14:
+
+Open raw excel file. It should have multiple tabs at the bottom, one for each city:
+- 南相馬
+- 浪江町
+- 富岡
+Copy the columns from EW to 100cm microsieverts/hour
+
+Insert a new sheet
+
+Paste special, values
+
 
 ```
 =CONCATENATE(A2,B2)

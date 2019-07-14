@@ -31,6 +31,7 @@ Open raw excel file. It should have multiple tabs at the bottom, one for each ci
 - 南相馬
 - 浪江町
 - 富岡
+
 Copy the columns from EW to 100cm microsieverts/hour
 
 Insert a new sheet

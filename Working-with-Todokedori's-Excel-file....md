@@ -1,5 +1,7 @@
 * Data is collected every 6 months, starts with 第１期〜第１５期
 * Order is Y, then X
+
+This step may not be necessary starting 2018-10
 * Change the rows labeled A-Z to numeric values from lookup table. Enter the following formula and hit **ctrl-shift-enter**
 ```
 =INDEX('Lookup TAble'!$B$2:$B$35,MATCH(TRUE,EXACT(B2,'Lookup TAble'!$A$2:$A$35),0))
@@ -15,7 +17,11 @@
 =CONCATENATE(F2,C2)
 ```
 * copy and paste special/values to eliminate forumulas
-* delete unnecessary columns. Should end up with: ID, Y, X, City, 1cm, 1cmyear, 100cm, 100cmyear, Date
+* delete unnecessary columns. Should end up with: 
+```
+ID, Y, X, City, 1cm, 1cmyear, 100cm, 100cmyear, Date
+```
+
 * save as 2011-04.csv
 * go to https://www.csvjson.com/csv2json
 * convert to json, copy into Sublime
